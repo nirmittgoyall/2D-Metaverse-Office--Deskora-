@@ -1,0 +1,14 @@
+{ "columns":44,
+ "image":"D:\/2D Metaverse Office (Deskora)\/frontend\/public\/Office.png",
+ "imageheight":768,
+ "imagewidth":1408,
+ "margin":0,
+ "name":"Deskora",
+ "spacing":0,
+ "tilecount":1056,
+ "tiledversion":"1.12.1",
+ "tileheight":32,
+ "tilewidth":32,
+ "type":"tileset",
+ "version":"1.10"
+}

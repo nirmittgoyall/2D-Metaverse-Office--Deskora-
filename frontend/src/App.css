@@ -1,0 +1,45 @@
+/* 🔥 RESET EVERYTHING */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 🔥 FULL SCREEN APP */
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden; /* ❌ remove scrollbars */
+  background: #000; /* fallback background */
+}
+
+/* 🎮 GAME CONTAINER */
+#game-container {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+
+/* Ensure the UI container is actually visible */
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+/* Kill any browser-added margins or black space */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden; /* Stops that unnecessary scroll */
+  background-color: #f0f2f5; /* A light color so it doesn't flash black */
+}
+
+canvas {
+  display: block;
+  width: 100vw !important;
+  height: 100vh !important;
+  object-fit: cover; /* Final layer of protection against bars */
+}
